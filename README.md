@@ -2,48 +2,70 @@
 
 Central documentation hub for `mono256_my-profile`.
 
-This repository defines product direction, MVP scope, architecture decisions, delivery plan, and operational runbooks for the multi-repository system.
+This repository is the single source of truth for product scope, architecture, implementation conventions, roadmap, and operational runbooks across the multi-repository system.
 
-## Purpose
+## Repository Purpose
 
-`mono256_my-profile-docs` is the single source of truth for:
+`mono256_my-profile-docs` documents:
 
-- product intent and constraints
-- architectural boundaries across repositories
-- implementation conventions and deployment model
-- execution roadmap and phase-level delivery criteria
-- runbooks for accounts, domains, and secrets
-- post-generation user guidance
+- product intent and MVP constraints
+- architecture boundaries and repository responsibilities
+- data/domain modeling and technical conventions
+- roadmap phases and delivery criteria
+- setup runbooks for accounts, DNS, and secrets
+- post-generation user continuity guides
 
-## Documentation Structure
+## Documentation Map
 
-- `docs/00-overview`: project foundation, architecture, domain model, conventions, deployment
-- `docs/01-roadmap`: execution phases, Phase 1 backlog, and definition of done
-- `docs/02-product`: MVP user journey, template strategy, and one-shot product model
-- `docs/03-runbooks`: setup checklists, DNS notes, and secrets management
-- `docs/04-future-guides`: user-facing continuity guides after generation
+- [Overview (`docs/00-overview`)](docs/00-overview)
+- [Roadmap (`docs/01-roadmap`)](docs/01-roadmap)
+- [Product (`docs/02-product`)](docs/02-product)
+- [Runbooks (`docs/03-runbooks`)](docs/03-runbooks)
+- [Future Guides (`docs/04-future-guides`)](docs/04-future-guides)
+- [Full Documentation Index](docs/README.md)
 
-## Read First
+## Read First (Recommended Order)
 
-For new contributors and future maintainers, read in this order:
+1. [Project Foundation](docs/00-overview/PROJECT_FOUNDATION.md)
+2. [MVP Scope](docs/00-overview/MVP_SCOPE.md)
+3. [Architecture Overview](docs/00-overview/ARCHITECTURE_OVERVIEW.md)
+4. [Repository Strategy](docs/00-overview/REPOSITORY_STRATEGY.md)
+5. [Technical Conventions](docs/00-overview/TECHNICAL_CONVENTIONS.md)
+6. [Environment and Deployment](docs/00-overview/ENVIRONMENT_AND_DEPLOYMENT.md)
+7. [Development Plan](docs/01-roadmap/DEVELOPMENT_PLAN.md)
 
-1. `docs/00-overview/PROJECT_FOUNDATION.md`
-2. `docs/00-overview/MVP_SCOPE.md`
-3. `docs/00-overview/ARCHITECTURE_OVERVIEW.md`
-4. `docs/00-overview/REPOSITORY_STRATEGY.md`
-5. `docs/00-overview/TECHNICAL_CONVENTIONS.md`
-6. `docs/01-roadmap/DEVELOPMENT_PLAN.md`
+## Core Documents
 
-## How This Supports Development Workflow
+### Product and Scope
 
-The documentation is organized to reduce ambiguity during implementation:
+- [Project Foundation](docs/00-overview/PROJECT_FOUNDATION.md)
+- [MVP Scope](docs/00-overview/MVP_SCOPE.md)
+- [One-Shot Operational Model](docs/02-product/ONE_SHOT_OPERATIONAL_MODEL.md)
 
-- Scope control: `MVP_SCOPE.md` prevents feature creep.
-- Architecture alignment: `ARCHITECTURE_OVERVIEW.md` and `REPOSITORY_STRATEGY.md` define system boundaries.
-- Data consistency: `DOMAIN_MODEL_V0.md` aligns API, worker, and persistence terminology.
-- Engineering consistency: `TECHNICAL_CONVENTIONS.md` standardizes tooling and repository scripts.
-- Execution clarity: roadmap and backlog documents turn strategy into deliverable steps.
-- Operational readiness: runbooks make environment setup and secret handling repeatable.
+### Architecture and Engineering
+
+- [Architecture Overview](docs/00-overview/ARCHITECTURE_OVERVIEW.md)
+- [Repository Strategy](docs/00-overview/REPOSITORY_STRATEGY.md)
+- [Domain Model v0](docs/00-overview/DOMAIN_MODEL_V0.md)
+- [Technical Conventions](docs/00-overview/TECHNICAL_CONVENTIONS.md)
+- [Environment and Deployment](docs/00-overview/ENVIRONMENT_AND_DEPLOYMENT.md)
+
+### Execution and Delivery
+
+- [Development Plan (Phase 0-14)](docs/01-roadmap/DEVELOPMENT_PLAN.md)
+- [Phase 1 Backlog](docs/01-roadmap/PHASE_1_BACKLOG.md)
+- [Phase 1 Definition of Done](docs/01-roadmap/PHASE_1_DEFINITION_OF_DONE.md)
+- [Decision Log](docs/00-overview/DECISION_LOG.md)
+
+## Workflow Support
+
+This documentation structure supports development flow by design:
+
+- scope decisions are centralized in [MVP Scope](docs/00-overview/MVP_SCOPE.md)
+- system boundaries are explicit in [Architecture Overview](docs/00-overview/ARCHITECTURE_OVERVIEW.md)
+- implementation consistency is defined in [Technical Conventions](docs/00-overview/TECHNICAL_CONVENTIONS.md)
+- execution planning is tracked in [Roadmap docs](docs/01-roadmap)
+- operational readiness is covered by [Runbooks](docs/03-runbooks)
 
 ## Related Repositories
 
@@ -54,10 +76,10 @@ The documentation is organized to reduce ambiguity during implementation:
 - `mono256_my-profile-contracts`
 - `mono256_my-profile-docs`
 
-## Maintenance Guideline
+## Documentation Maintenance Rule
 
-When a technical or product decision changes, update:
+When a product or technical decision changes:
 
-1. The relevant document.
-2. `docs/00-overview/DECISION_LOG.md` with date, decision, and reason.
-3. Any roadmap artifact impacted by the change.
+1. update the relevant document
+2. add or update an entry in [Decision Log](docs/00-overview/DECISION_LOG.md)
+3. update impacted roadmap/backlog documents
